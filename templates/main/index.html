@@ -23,14 +23,14 @@
     <main class="principal">
         <section class="menu-lateral">
             <nav class="menu-lateral__navegacao">
-                <a href="#"><img src="/assets/ícones/1x/Home - ativo.png"> Entrada</a>
-                <a href="#"><img src="/assets/ícones/1x/Mais vistas - inativo.png"> Saída</a>
+                <a href="#"><img class="botao_adicao" src="{% static 'assets/imgs/botao_adicao.png' %}">Entrada</a>
+                <a href="#"><img class="botao_subtracao" src="{% static 'assets/imgs/botao_subtracao.png' %}">Saída</a>
             </nav>
         </section>
         <section class="conteudo">
             <section class="banner">
-                <img class="banner__imagem" src="/assets/imagens/Banner(2).png" alt="Resumo das informações">
-                <h1 class="banner__titulo"> Aqui ficará o compilado das informações principais!</h1>
+                <img class="banner__imagem" src="{% static 'assets/imgs/logo_organico_sem_fundo.png' %}" alt="Resumo das informações">
+                <!-- <h1 class="banner__titulo">Aqui ficará o compilado das informações principais!</h1> -->
             </section>
             <section class="tags">
                 <p class="tags__titulo">Selecione o mês:</p>
@@ -50,6 +50,7 @@
                         <li class="card">Gasto 3</li>
                         <li class="card">Gasto 4</li>
                         <li class="card">Gasto 5</li>
+                        <li class="card">Gasto 6</li>
                     </ul>
                 </div>
             </section>
