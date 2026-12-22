@@ -1,0 +1,11 @@
+header {
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.logo-img-desktop {
+    width: 100px;
+    height: 50px;
+}

@@ -1,0 +1,35 @@
+header {
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+.navigation-menu {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img-desktop {
+    width: auto;
+    height: 150px;
+}
+
+.list-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0;
+    width: 400px;
+}
+
+.list-links li {
+    margin: 16px 0;
+}
+
+.list-links li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 24px;
+}
