@@ -23,8 +23,8 @@
     <main class="principal">
         <section class="menu-lateral">
             <nav class="menu-lateral__navegacao">
-                <a href="#"><img class="botao_adicao" src="{% static 'assets/imgs/botao_adicao.png' %}">Entrada</a>
-                <a href="#"><img class="botao_subtracao" src="{% static 'assets/imgs/botao_subtracao.png' %}">Saída</a>
+                <a href="{% url 'add-income' %}"><img class="botao_adicao" src="{% static 'assets/imgs/botao_adicao.png' %}">Entrada</a>
+                <a href="{% url 'add-outcome' %}"><img class="botao_subtracao" src="{% static 'assets/imgs/botao_subtracao.png' %}">Saída</a>
             </nav>
         </section>
         <section class="conteudo">
