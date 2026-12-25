@@ -20,41 +20,13 @@
             </ul>
         </nav>
     </header>
-    <main class="principal">
-        <section class="menu-lateral">
-            <nav class="menu-lateral__navegacao">
-                <a href="{% url 'add-income' %}"><img class="botao_adicao" src="{% static 'assets/imgs/botao_adicao.png' %}">Entrada</a>
-                <a href="{% url 'add-outcome' %}"><img class="botao_subtracao" src="{% static 'assets/imgs/botao_subtracao.png' %}">Saída</a>
-            </nav>
-        </section>
-        <section class="conteudo">
-            <section class="banner">
-                <img class="banner__imagem" src="{% static 'assets/imgs/logo_organico_sem_fundo.png' %}" alt="Resumo das informações">
-                <!-- <h1 class="banner__titulo">Aqui ficará o compilado das informações principais!</h1> -->
+    <main class="index">
+        <fieldset class="cashflow-fieldset">
+            <section class="cashflow-buttons">
+                <a href="{% url 'add-income' %}"><img class="inflow-button" src="{% static 'assets/imgs/botao_adicao.png' %}">Entrada</a>
+                <a href="{% url 'add-outcome' %}"><img class="outflow-button" src="{% static 'assets/imgs/botao_subtracao.png' %}">Saída</a>
             </section>
-            <section class="tags">
-                <p class="tags__titulo">Selecione o mês:</p>
-                <ul class="tags__lista">
-                    <li class="tags__tag">Atual</li>
-                    <li class="tags__tag">Novembro</li>
-                    <li class="tags__tag">Dezembro</li>
-                    <li class="tags__tag">Janeiro</li>
-                </ul>
-            </section>
-            <section class="galeria">
-                <div class="cards">
-                    <h2 class="cards__titulo">Lista de Gastos</h2>
-                    <ul class="cards__lista">
-                        <li class="card">Gasto 1</li>
-                        <li class="card">Gasto 2</li>
-                        <li class="card">Gasto 3</li>
-                        <li class="card">Gasto 4</li>
-                        <li class="card">Gasto 5</li>
-                        <li class="card">Gasto 6</li>
-                    </ul>
-                </div>
-            </section>
-        </section>
+        </fieldset>
     </main>
 </body>
 </html>

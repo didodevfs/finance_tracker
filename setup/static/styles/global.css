@@ -2,19 +2,4 @@
 body, img, nav {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    line-height: 1;
-    font-family: 'Space Grotesk', sans-serif;
-    min-height: 100vh;
-    background: linear-gradient(#041833,#006400,#8b4513);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-}
-
-ol, ul {
-    list-style: none;
 }
