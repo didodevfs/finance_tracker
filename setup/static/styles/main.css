@@ -30,17 +30,26 @@
     border: 1px solid #cccccc;
     border-radius: 5px;
     cursor: pointer;
+    font-weight: bold;
 }
 
-.inflow-button {
+.inflow-img {
     width: 40px;
     height: 40px;
     text-decoration: none;
 }
 
-.outflow-button {
+.inflow-button {
+    color: green;
+}
+
+.outflow-img {
     margin-left: 0.3rem;
     width: 30px;
     height: 30px;
     text-decoration: none;
+}
+
+.outflow-button {
+    color: red;
 }
